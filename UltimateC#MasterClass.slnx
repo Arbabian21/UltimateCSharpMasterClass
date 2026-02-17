@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SimpleCalculator/SimpleCalculator.csproj" Id="1e813c33-85a0-4063-aab3-56b83d5bc66b" />
+  <Project Path="test/test.csproj" Id="b1624674-ec4a-44f4-b9cb-d69228259c2e" />
+  <Project Path="ToDoList/ToDoList.csproj" />
+</Solution>
