@@ -11,3 +11,13 @@ Console.WriteLine($"year is {internationalPizzaDay24.Year}");
 Console.WriteLine($"month is {internationalPizzaDay24.Month}");
 Console.WriteLine($"day is {internationalPizzaDay24.Day}");
 Console.WriteLine($"day of the week is {internationalPizzaDay24.DayOfWeek}");
+
+class Rectangle
+{
+    public int Width { get; set; }
+    public int Height { get; set; }
+    public Rectangle(int width, int height)
+    {
+        Width = width; Height = height;
+    }
+}
